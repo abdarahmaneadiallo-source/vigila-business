@@ -1,0 +1,1 @@
+var e=class e extends Response{static json(t,n){let r=new Headers(n?.headers);return r.set(`content-type`,`application/json`),new e(JSON.stringify(t),{...n,headers:r})}};export{e as t};

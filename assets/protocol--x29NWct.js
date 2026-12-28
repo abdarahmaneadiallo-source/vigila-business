@@ -1,0 +1,1 @@
+var e=/\b(?:OPP|PROP)-\d{4}-\d{4,}(?:-V\d+)?\b/g,t=12e3;export{e as n,t};
