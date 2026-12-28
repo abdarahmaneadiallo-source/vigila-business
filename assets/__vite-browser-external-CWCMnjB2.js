@@ -1,0 +1,1 @@
+import{d as e}from"./worker-BAFTBk99.js";var t=/* @__PURE__ */ e(((e,t)=>{t.exports={}}));export default t();export{t};

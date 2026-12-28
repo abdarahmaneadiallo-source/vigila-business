@@ -1,1 +1,0 @@
-import{$r as e,Xr as t}from"./index-Gr9H-plm.js";var n=t=>e(t.title)===e(t.company_name),r=e=>n(e)?[t(e.country),e.sector].filter(e=>e!==`Autre`).join(`, `):e.title,i=e=>n(e)?e.company_name:`${e.company_name}\xA0: ${e.title}`;export{n,r,i as t};
